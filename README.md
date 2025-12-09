@@ -1,0 +1,2 @@
+# tradingpro
+PEQUEÑO FONDO DE INVERSIÓN 
